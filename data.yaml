@@ -1,0 +1,5 @@
+train: D:/bian/code/YOLO/yolov8_1109/forest_fire/train/images
+val: D:/bian/code/YOLO/yolov8_1109/forest_fire/valid/images
+test: D:/bian/code/YOLO/yolov8_1109/forest_fire/test/images
+nc: 1
+names: ['smoke']
